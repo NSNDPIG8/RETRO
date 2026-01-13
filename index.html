@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reetro | Vintage Editorial Fashion</title>
+    
+    <!-- Google Fonts: Montserrat is the primary font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#FFFFFF', 
+              offwhite: '#FBFBFB',
+              navy: '#1A1A1A', 
+              retroRed: '#C92A2A', 
+              retroOrange: '#F05A28', 
+              mustard: '#F5C518', 
+              charcoal: '#111111',
+              border: '#E5E7EB',
+            },
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'],
+              montserrat: ['Montserrat', 'sans-serif'],
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out',
+              'slide-up': 'slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1)',
+              'grain': 'grain 8s steps(10) infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                  '0%': { opacity: '0' },
+                  '100%': { opacity: '1' },
+              },
+              slideUp: {
+                  '0%': { transform: 'translateY(15px)', opacity: '0' },
+                  '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+              grain: {
+                  '0%, 100%': { transform: 'translate(0, 0)' },
+                  '10%': { transform: 'translate(-5%, -10%)' },
+                  '20%': { transform: 'translate(-15%, 5%)' },
+                  '50%': { transform: 'translate(-15%, 10%)' },
+                  '90%': { transform: 'translate(-10%, 10%)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Montserrat', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      .vintage-grain {
+        position: fixed;
+        top: -150%;
+        left: -150%;
+        width: 300%;
+        height: 300%;
+        background-image: url('https://grainy-gradients.vercel.app/noise.svg');
+        pointer-events: none;
+        z-index: 9999;
+        opacity: 0.02;
+        animation: grain 8s steps(10) infinite;
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f9f9f9;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #1a1a1a;
+        border-radius: 0px;
+      }
+      input, select, textarea {
+        font-family: 'Montserrat', sans-serif !important;
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react-dom": "https://esm.sh/react-dom@18.3.1",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client?deps=react@18.3.1",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.22.3?deps=react@18.3.1,react-dom@18.3.1",
+    "lucide-react": "https://esm.sh/lucide-react@0.363.0?deps=react@18.3.1",
+    "@google/genai": "https://esm.sh/@google/genai@0.1.1",
+    "recharts": "https://esm.sh/recharts@2.12.3?deps=react@18.3.1,react-dom@18.3.1",
+    "vite": "https://esm.sh/vite@5.2.0",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@4.2.1",
+    "path": "https://esm.sh/path-browserify@1.0.1",
+    "axios": "https://esm.sh/axios@1.6.8",
+    "jwt-decode": "https://esm.sh/jwt-decode@4.0.0",
+    "react-redux": "https://esm.sh/react-redux@9.1.0?deps=react@18.3.1,react-dom@18.3.1",
+    "redux-persist": "https://esm.sh/redux-persist@6.0.0?deps=react@18.3.1",
+    "redux-persist/integration/react": "https://esm.sh/redux-persist@6.0.0/integration/react?deps=react@18.3.1",
+    "@reduxjs/toolkit": "https://esm.sh/@reduxjs/toolkit@2.2.3?deps=react@18.3.1,react-redux@9.1.0",
+    "@paypal/react-paypal-js": "https://esm.sh/@paypal/react-paypal-js@8.1.3?deps=react@18.3.1,react-dom@18.3.1",
+    "qs": "https://esm.sh/qs@6.12.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "redux-persist/": "https://esm.sh/redux-persist@^6.0.0/",
+    "express": "https://esm.sh/express@^5.2.1",
+    "cors": "https://esm.sh/cors@^2.8.5",
+    "dotenv": "https://esm.sh/dotenv@^17.2.3",
+    "jsonwebtoken": "https://esm.sh/jsonwebtoken@^9.0.3",
+    "mongoose": "https://esm.sh/mongoose@^9.0.2",
+    "crypto": "https://esm.sh/crypto@^1.0.1",
+    "bcrypt": "https://esm.sh/bcrypt@^6.0.0"
+  }
+}
+</script>
+</head>
+<body class="bg-white text-black font-sans antialiased relative selection:bg-retroOrange selection:text-white">
+    <div class="vintage-grain"></div>
+    <div id="root"></div>
+    <script type="module" src="./src/main.tsx"></script>
+</body>
+</html>
